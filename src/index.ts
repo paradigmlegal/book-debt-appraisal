@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import defaultRules from "../config/pricing-rules.json" with { type: "json" };
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { checkDebtors, makeLookup, type CompanyLookup } from "./companies-house/index.js";
@@ -11,9 +12,12 @@ export { renderMarkdown } from "./report/markdown.js";
 export type { PricingRules } from "./pricing/index.js";
 
 export const ENGINE_VERSION = "0.1.0";
+/** Repo root when run from source (CLI, scripts, tests). Not meaningful inside a bundled server build. */
 export const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
-export async function loadRules(file = path.join(ROOT_DIR, "config", "pricing-rules.json")): Promise<PricingRules> {
+/** Pricing rules: the bundled config/pricing-rules.json, or a file you pass. */
+export async function loadRules(file?: string): Promise<PricingRules> {
+  if (!file) return structuredClone(defaultRules) as unknown as PricingRules;
   return JSON.parse(await readFile(file, "utf8"));
 }
 
@@ -41,7 +45,7 @@ export async function appraise(input: AppraiseInput): Promise<Appraisal> {
     mode: input.extractionMode ?? "auto",
     valuationDate,
   });
-  const lookup = input.companyLookup ?? makeLookup({ stub: input.forceStubCompaniesHouse, rootDir: ROOT_DIR });
+  const lookup = input.companyLookup ?? makeLookup({ stub: input.forceStubCompaniesHouse });
   const debtorChecks = await checkDebtors(extraction.lines, lookup, valuationDate);
   const priced = priceLedger(extraction.lines, debtorChecks, caseAnswers, rules, valuationDate);
   const { lines: _l, ...extractionMeta } = extraction;

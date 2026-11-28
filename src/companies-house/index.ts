@@ -1,5 +1,7 @@
 import { readFile, mkdir, writeFile } from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
+import stubFixture from "../../fixtures/companies-house/companies.json" with { type: "json" };
 import type { DebtorCheck, DebtorStatus, NormalisedLine } from "../types.js";
 import { nameSimilarity, normaliseCompanyNumber, normaliseName } from "../util/parse.js";
 
@@ -36,10 +38,8 @@ export interface CompanyLookup {
 
 export class StubCompaniesHouse implements CompanyLookup {
   readonly source = "stub" as const;
-  private data: ChCompanyProfile[] | null = null;
-  constructor(private fixturePath: string) {}
+  constructor(private data: ChCompanyProfile[] = stubFixture.companies as ChCompanyProfile[]) {}
   private async load(): Promise<ChCompanyProfile[]> {
-    if (!this.data) this.data = JSON.parse(await readFile(this.fixturePath, "utf8")).companies as ChCompanyProfile[];
     return this.data;
   }
   async getByNumber(n: string) {
@@ -90,10 +90,12 @@ export class LiveCompaniesHouse implements CompanyLookup {
   }
 }
 
-export function makeLookup(opts: { stub?: boolean; rootDir: string }): CompanyLookup {
+export function makeLookup(opts: { stub?: boolean; cacheDir?: string } = {}): CompanyLookup {
   const key = process.env.COMPANIES_HOUSE_API_KEY;
-  if (!opts.stub && key) return new LiveCompaniesHouse(key, path.join(opts.rootDir, ".cache", "companies-house"));
-  return new StubCompaniesHouse(path.join(opts.rootDir, "fixtures", "companies-house", "companies.json"));
+  // Serverless hosts (Vercel) only allow writes under the temp directory.
+  const cacheDir = opts.cacheDir ?? (process.env.VERCEL ? path.join(os.tmpdir(), "companies-house") : path.join(process.cwd(), ".cache", "companies-house"));
+  if (!opts.stub && key) return new LiveCompaniesHouse(key, cacheDir);
+  return new StubCompaniesHouse();
 }
 
 const INSOLVENT = new Set(["liquidation", "administration", "receivership", "voluntary-arrangement", "insolvency-proceedings"]);

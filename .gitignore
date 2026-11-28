@@ -7,3 +7,6 @@ out/
 # Real ledgers must never be committed. Put them in a folder outside the repo.
 ledgers/
 uploads/
+.svelte-kit/
+.vercel/
+build/
