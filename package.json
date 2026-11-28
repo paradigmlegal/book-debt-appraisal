@@ -1,0 +1,30 @@
+{
+  "name": "book-debt-appraisal",
+  "version": "0.1.0",
+  "description": "Appraises insolvency book debt ledgers and suggests an offer (stage 1 engine)",
+  "scripts": {
+    "test": "vitest run",
+    "appraise": "node --env-file-if-exists=.env --import tsx src/cli.ts",
+    "samples": "tsx scripts/make-samples.ts",
+    "demo": "tsx scripts/run-samples.ts",
+    "typecheck": "tsc"
+  },
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "exceljs": "^4.4.0",
+    "papaparse": "^5.7.1",
+    "unpdf": "^2.2.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/papaparse": "^5.5.2",
+    "@types/pdfkit": "^0.17.7",
+    "pdfkit": "^0.21.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "private": "true"
+}

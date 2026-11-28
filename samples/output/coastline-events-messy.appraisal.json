@@ -1,0 +1,580 @@
+{
+  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "engineVersion": "0.1.0",
+  "rulesVersion": "0.1-draft",
+  "caseAnswers": {
+    "companyName": "Coastline Events & Catering Ltd",
+    "companyNumber": "ZZ900003",
+    "insolvencyType": "CVL",
+    "appointmentDate": "2026-09-01",
+    "ipName": "Sample IP",
+    "ipFirm": "Example Insolvency Ltd",
+    "chargeOverDebts": "no",
+    "chargeHolder": null,
+    "collectionAttempted": "letters-sent",
+    "recordsCompleteness": "ledger-only",
+    "knownDisputesOrSetOff": null,
+    "connectedPartyDebtors": [
+      "Coastline Events (Dave's loan acct)"
+    ],
+    "notes": "Director's loan account appears on the ledger."
+  },
+  "valuationDate": "2026-11-28",
+  "extraction": {
+    "method": "generic-table",
+    "sourceFile": "coastline-events-messy.xlsx",
+    "reportDate": null,
+    "ledgerOwner": null,
+    "printedTotal": 38880.5,
+    "warnings": [
+      "Workbook has 2 sheets; used the one that read best."
+    ]
+  },
+  "debtorChecks": [
+    {
+      "debtorName": "Seaview Hotels Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000114",
+      "registeredName": "SEAVIEW HOTELS LTD",
+      "companyStatus": "active",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "company-number",
+      "source": "stub",
+      "signals": [
+        "Last accounts: total-exemption-full to 2025-12-31."
+      ]
+    },
+    {
+      "debtorName": "Harrowgate Wedding Venues",
+      "status": "active",
+      "companyNumber": "ZZ000301",
+      "registeredName": "HARROWGATE WEDDING VENUES LTD",
+      "companyStatus": "active",
+      "accountsType": "micro-entity",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: micro-entity to 2025-09-30."
+      ]
+    },
+    {
+      "debtorName": "Mrs J Pembury",
+      "status": "not-a-company",
+      "companyNumber": null,
+      "registeredName": null,
+      "companyStatus": null,
+      "accountsType": null,
+      "accountsOverdue": null,
+      "confirmationStatementOverdue": null,
+      "hasInsolvencyHistory": null,
+      "incorporatedOn": null,
+      "matchedBy": "none",
+      "source": "none",
+      "signals": [
+        "Individual or sole trader: not on Companies House. No credit check run (data protection: only add one if needed)."
+      ]
+    },
+    {
+      "debtorName": "D. Okoro t/a Okoro Photography",
+      "status": "not-a-company",
+      "companyNumber": null,
+      "registeredName": null,
+      "companyStatus": null,
+      "accountsType": null,
+      "accountsOverdue": null,
+      "confirmationStatementOverdue": null,
+      "hasInsolvencyHistory": null,
+      "incorporatedOn": null,
+      "matchedBy": "none",
+      "source": "none",
+      "signals": [
+        "Individual or sole trader: not on Companies House. No credit check run (data protection: only add one if needed)."
+      ]
+    },
+    {
+      "debtorName": "Saltmarsh Brewing Co",
+      "status": "active",
+      "companyNumber": "ZZ000302",
+      "registeredName": "SALTMARSH BREWING CO LTD",
+      "companyStatus": "active",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2025-01-20",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: total-exemption-full to 2025-12-31.",
+        "Young company (incorporated 2025-01-20)."
+      ]
+    },
+    {
+      "debtorName": "Penhallow Golf Club",
+      "status": "active",
+      "companyNumber": "ZZ000303",
+      "registeredName": "PENHALLOW GOLF CLUB LIMITED",
+      "companyStatus": "active",
+      "accountsType": "full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: full to 2025-12-31.",
+        "Has registered charges (secured lender ranks ahead if it fails)."
+      ]
+    },
+    {
+      "debtorName": "Gullrock Festivals Ltd",
+      "status": "in-insolvency",
+      "companyNumber": "ZZ000304",
+      "registeredName": "GULLROCK FESTIVALS LTD",
+      "companyStatus": "liquidation",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": true,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "In liquidation; likely only a dividend, if anything."
+      ]
+    },
+    {
+      "debtorName": "Coastline Events (Dave's loan acct)",
+      "status": "not-a-company",
+      "companyNumber": null,
+      "registeredName": null,
+      "companyStatus": null,
+      "accountsType": null,
+      "accountsOverdue": null,
+      "confirmationStatementOverdue": null,
+      "hasInsolvencyHistory": null,
+      "incorporatedOn": null,
+      "matchedBy": "none",
+      "source": "stub",
+      "signals": [
+        "Doesn't look like a registered company (partnership, sole trader or unincorporated body?)."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "debtorName": "Seaview Hotels Ltd",
+      "companyNumber": "ZZ000114",
+      "invoiceNumber": "1043",
+      "invoiceDate": "2026-03-03",
+      "dueDate": "2026-04-02",
+      "amountOutstanding": 3450,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Spring conference AV",
+      "lineId": "L0001",
+      "ageDays": 240,
+      "ageBand": "181-365",
+      "debtorStatus": "active",
+      "recoveryRate": 0.3,
+      "expectedRecovery": 1035,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Seaview Hotels Ltd",
+      "companyNumber": "ZZ000114",
+      "invoiceNumber": "1078",
+      "invoiceDate": "2026-05-20",
+      "dueDate": "2026-06-19",
+      "amountOutstanding": 1980,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0002",
+      "ageDays": 162,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.45,
+      "expectedRecovery": 891,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Harrowgate Wedding Venues",
+      "companyNumber": null,
+      "invoiceNumber": "1052",
+      "invoiceDate": "2026-04-14",
+      "dueDate": "2026-05-14",
+      "amountOutstanding": 2760,
+      "disputed": true,
+      "debtorType": "unknown",
+      "notes": "Say marquee was late - complaint",
+      "lineId": "L0003",
+      "ageDays": 198,
+      "ageBand": "181-365",
+      "debtorStatus": "active",
+      "recoveryRate": 0.09449999999999999,
+      "expectedRecovery": 260.82,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        },
+        {
+          "rule": "Marked as disputed",
+          "multiplier": 0.35
+        }
+      ],
+      "flags": [
+        "Disputed on the ledger: need the paperwork to assess."
+      ]
+    },
+    {
+      "debtorName": "Harrowgate Wedding Venues",
+      "companyNumber": null,
+      "invoiceNumber": "1090",
+      "invoiceDate": "2026-06-06",
+      "dueDate": "2026-07-06",
+      "amountOutstanding": 1140,
+      "disputed": false,
+      "debtorType": "unknown",
+      "notes": "paid £200 on account in July",
+      "lineId": "L0004",
+      "ageDays": 145,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.405,
+      "expectedRecovery": 461.7,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": [
+        "Ledger note: \"paid £200 on account in July\". Check the balance is net of any part payment."
+      ]
+    },
+    {
+      "debtorName": "Mrs J Pembury",
+      "companyNumber": null,
+      "invoiceNumber": "1061",
+      "invoiceDate": "2026-05-02",
+      "dueDate": "2026-06-01",
+      "amountOutstanding": 985,
+      "disputed": false,
+      "debtorType": "individual",
+      "notes": "Wedding - balance",
+      "lineId": "L0005",
+      "ageDays": 180,
+      "ageBand": "91-180",
+      "debtorStatus": "not-a-company",
+      "recoveryRate": 0.21600000000000003,
+      "expectedRecovery": 212.76,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: not-a-company",
+          "multiplier": 0.6
+        },
+        {
+          "rule": "Debtor balance £985",
+          "multiplier": 0.8
+        }
+      ],
+      "flags": [
+        "Individual debtor: personal data; check whether consumer credit / FCA debt-collecting rules apply."
+      ]
+    },
+    {
+      "debtorName": "D. Okoro t/a Okoro Photography",
+      "companyNumber": null,
+      "invoiceNumber": "1066",
+      "invoiceDate": "2026-05-11",
+      "dueDate": "2026-06-10",
+      "amountOutstanding": 420,
+      "disputed": false,
+      "debtorType": "individual",
+      "notes": null,
+      "lineId": "L0006",
+      "ageDays": 171,
+      "ageBand": "91-180",
+      "debtorStatus": "not-a-company",
+      "recoveryRate": 0.21600000000000003,
+      "expectedRecovery": 90.72,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: not-a-company",
+          "multiplier": 0.6
+        },
+        {
+          "rule": "Debtor balance £420",
+          "multiplier": 0.8
+        }
+      ],
+      "flags": [
+        "Individual debtor: personal data; check whether consumer credit / FCA debt-collecting rules apply."
+      ]
+    },
+    {
+      "debtorName": "Saltmarsh Brewing Co",
+      "companyNumber": null,
+      "invoiceNumber": "1083",
+      "invoiceDate": "2026-06-02",
+      "dueDate": "2026-07-02",
+      "amountOutstanding": 2315.5,
+      "disputed": false,
+      "debtorType": "unknown",
+      "notes": "Beer festival staging",
+      "lineId": "L0007",
+      "ageDays": 149,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.405,
+      "expectedRecovery": 937.78,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Young company (<2 years)",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Penhallow Golf Club",
+      "companyNumber": null,
+      "invoiceNumber": "1097",
+      "invoiceDate": "2026-07-01",
+      "dueDate": "2026-07-31",
+      "amountOutstanding": 6200,
+      "disputed": false,
+      "debtorType": "unknown",
+      "notes": "Open day catering",
+      "lineId": "L0008",
+      "ageDays": 120,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.4725,
+      "expectedRecovery": 2929.5,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: full",
+          "multiplier": 1.05
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Penhallow Golf Club",
+      "companyNumber": null,
+      "invoiceNumber": "CR12",
+      "invoiceDate": "2026-07-15",
+      "dueDate": "2026-08-14",
+      "amountOutstanding": -350,
+      "disputed": false,
+      "debtorType": "unknown",
+      "notes": "credit - short on staff",
+      "lineId": "L0009",
+      "ageDays": 106,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.4725,
+      "expectedRecovery": -165.37,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: full",
+          "multiplier": 1.05
+        }
+      ],
+      "flags": [
+        "Credit note or unallocated payment: nets off the debtor's balance."
+      ]
+    },
+    {
+      "debtorName": "Gullrock Festivals Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "0998",
+      "invoiceDate": "2025-09-28",
+      "dueDate": "2025-10-28",
+      "amountOutstanding": 12480,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Main stage hire - they went bust?",
+      "lineId": "L0010",
+      "ageDays": 396,
+      "ageBand": "1-2y",
+      "debtorStatus": "in-insolvency",
+      "recoveryRate": 0.0046,
+      "expectedRecovery": 56.91,
+      "factors": [
+        {
+          "rule": "Age band 1-2y",
+          "multiplier": 0.16
+        },
+        {
+          "rule": "Debtor status: in-insolvency",
+          "multiplier": 0.03
+        },
+        {
+          "rule": "Debtor balance £12,480",
+          "multiplier": 0.95
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Coastline Events (Dave's loan acct)",
+      "companyNumber": null,
+      "invoiceNumber": "J-04",
+      "invoiceDate": "2026-01-01",
+      "dueDate": "2026-01-31",
+      "amountOutstanding": 7500,
+      "disputed": false,
+      "debtorType": "unknown",
+      "notes": "director owes - check with accountant",
+      "lineId": "L0011",
+      "ageDays": 301,
+      "ageBand": "181-365",
+      "debtorStatus": "not-a-company",
+      "recoveryRate": 0,
+      "expectedRecovery": 0,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: not-a-company",
+          "multiplier": 0.6
+        },
+        {
+          "rule": "Looks like a director's loan account",
+          "multiplier": 0
+        },
+        {
+          "rule": "Connected party",
+          "multiplier": 0.5
+        }
+      ],
+      "flags": [
+        "Looks like a director's loan account, not a trade debt: left out of the book debt price. Value it separately as a claim against the director (OPP-01 claims angle).",
+        "Connected party: may be better pursued as part of a wider claim (e.g. director's loan or transaction at undervalue)."
+      ]
+    }
+  ],
+  "totals": {
+    "lineCount": 11,
+    "debtorCount": 8,
+    "faceValue": 38880.5,
+    "expectedGrossRecovery": 6710.82,
+    "caseAdjustment": 0.59,
+    "expectedNetRecovery": 3925.83,
+    "collectionCosts": 868.87,
+    "suggestedOffer": 1200,
+    "offerAsPctOfFace": 3.09
+  },
+  "decision": {
+    "kind": "offer",
+    "reasons": []
+  },
+  "caseFlags": [
+    "Ledger only, no invoices or contracts: proving debts will be harder; priced down.",
+    "Connected-party debtors: Coastline Events (Dave's loan acct).",
+    "2 debtor(s) are individuals: personal data, and consumer debt collection may need FCA permission. Consider excluding them."
+  ],
+  "byAgeBand": [
+    {
+      "band": "91-180",
+      "count": 7,
+      "faceValue": 12690.5,
+      "expectedRecovery": 5358.09
+    },
+    {
+      "band": "181-365",
+      "count": 3,
+      "faceValue": 13710,
+      "expectedRecovery": 1295.82
+    },
+    {
+      "band": "1-2y",
+      "count": 1,
+      "faceValue": 12480,
+      "expectedRecovery": 56.91
+    }
+  ]
+}

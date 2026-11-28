@@ -1,0 +1,15 @@
+{
+  "companyName": "Northbank Signage Ltd",
+  "companyNumber": "ZZ900001",
+  "insolvencyType": "CVL",
+  "appointmentDate": "2026-10-09",
+  "ipName": "Sample IP",
+  "ipFirm": "Example Recovery LLP",
+  "chargeOverDebts": "yes-released",
+  "chargeHolder": "Example Invoice Finance Ltd",
+  "collectionAttempted": "letters-sent",
+  "recordsCompleteness": "full",
+  "knownDisputesOrSetOff": "Oakmere say the boards were the wrong colour.",
+  "connectedPartyDebtors": [],
+  "notes": null
+}

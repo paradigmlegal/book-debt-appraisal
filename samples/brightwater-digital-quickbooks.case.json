@@ -1,0 +1,15 @@
+{
+  "companyName": "Brightwater Digital Ltd",
+  "companyNumber": "ZZ900004",
+  "insolvencyType": "administration",
+  "appointmentDate": "2026-10-20",
+  "ipName": "Sample Administrator",
+  "ipFirm": "Example Advisory LLP",
+  "chargeOverDebts": "yes-not-released",
+  "chargeHolder": "Example Commercial Finance plc",
+  "collectionAttempted": "agent-instructed",
+  "recordsCompleteness": "full",
+  "knownDisputesOrSetOff": null,
+  "connectedPartyDebtors": [],
+  "notes": null
+}

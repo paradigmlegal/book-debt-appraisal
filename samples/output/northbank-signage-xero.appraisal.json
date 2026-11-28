@@ -1,0 +1,671 @@
+{
+  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "engineVersion": "0.1.0",
+  "rulesVersion": "0.1-draft",
+  "caseAnswers": {
+    "companyName": "Northbank Signage Ltd",
+    "companyNumber": "ZZ900001",
+    "insolvencyType": "CVL",
+    "appointmentDate": "2026-10-09",
+    "ipName": "Sample IP",
+    "ipFirm": "Example Recovery LLP",
+    "chargeOverDebts": "yes-released",
+    "chargeHolder": "Example Invoice Finance Ltd",
+    "collectionAttempted": "letters-sent",
+    "recordsCompleteness": "full",
+    "knownDisputesOrSetOff": "Oakmere say the boards were the wrong colour.",
+    "connectedPartyDebtors": [],
+    "notes": null
+  },
+  "valuationDate": "2026-11-28",
+  "extraction": {
+    "method": "xero",
+    "sourceFile": "northbank-signage-xero.xlsx",
+    "reportDate": "2026-10-31",
+    "ledgerOwner": "Northbank Signage Ltd",
+    "printedTotal": 37668,
+    "warnings": []
+  },
+  "debtorChecks": [
+    {
+      "debtorName": "Fernlea Retail Parks Limited",
+      "status": "active",
+      "companyNumber": "ZZ000101",
+      "registeredName": "FERNLEA RETAIL PARKS LIMITED",
+      "companyStatus": "active",
+      "accountsType": "full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: full to 2025-12-31.",
+        "Has registered charges (secured lender ranks ahead if it fails)."
+      ]
+    },
+    {
+      "debtorName": "Quillon Dental Group Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000102",
+      "registeredName": "QUILLON DENTAL GROUP LTD",
+      "companyStatus": "active",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: total-exemption-full to 2025-12-31."
+      ]
+    },
+    {
+      "debtorName": "Marrow & Finch Estate Agents Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000103",
+      "registeredName": "MARROW & FINCH ESTATE AGENTS LTD",
+      "companyStatus": "active",
+      "accountsType": "micro-entity",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: micro-entity to 2025-09-30."
+      ]
+    },
+    {
+      "debtorName": "Holloway Street Gym Ltd",
+      "status": "active-warning",
+      "companyNumber": "ZZ000104",
+      "registeredName": "HOLLOWAY STREET GYM LTD",
+      "companyStatus": "active-proposal-to-strike-off",
+      "accountsType": "micro-entity",
+      "accountsOverdue": true,
+      "confirmationStatementOverdue": true,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Proposal to strike off.",
+        "Accounts overdue.",
+        "Confirmation statement overdue.",
+        "Last accounts: micro-entity to 2023-03-31."
+      ]
+    },
+    {
+      "debtorName": "Tarnside Motor Company Limited",
+      "status": "in-insolvency",
+      "companyNumber": "ZZ000105",
+      "registeredName": "TARNSIDE MOTOR COMPANY LIMITED",
+      "companyStatus": "liquidation",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": true,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "In liquidation; likely only a dividend, if anything."
+      ]
+    },
+    {
+      "debtorName": "Brackwater Leisure Ltd",
+      "status": "dissolved",
+      "companyNumber": "ZZ000106",
+      "registeredName": "BRACKWATER LEISURE LTD",
+      "companyStatus": "dissolved",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Dissolved on 2026-06-17; would need restoring to the register before suing."
+      ]
+    },
+    {
+      "debtorName": "Kestrel Lane Pharmacy Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000107",
+      "registeredName": "KESTREL LANE PHARMACY LTD",
+      "companyStatus": "active",
+      "accountsType": null,
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2025-08-11",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Young company (incorporated 2025-08-11)."
+      ]
+    },
+    {
+      "debtorName": "Oakmere Property Management Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000108",
+      "registeredName": "OAKMERE PROPERTY MANAGEMENT LTD",
+      "companyStatus": "active",
+      "accountsType": "micro-entity",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: micro-entity to 2025-09-30."
+      ]
+    },
+    {
+      "debtorName": "The Crown & Anchor (Mr P Treloar)",
+      "status": "not-a-company",
+      "companyNumber": null,
+      "registeredName": null,
+      "companyStatus": null,
+      "accountsType": null,
+      "accountsOverdue": null,
+      "confirmationStatementOverdue": null,
+      "hasInsolvencyHistory": null,
+      "incorporatedOn": null,
+      "matchedBy": "none",
+      "source": "none",
+      "signals": [
+        "Individual or sole trader: not on Companies House. No credit check run (data protection: only add one if needed)."
+      ]
+    },
+    {
+      "debtorName": "Vantage Print Partners",
+      "status": "not-a-company",
+      "companyNumber": null,
+      "registeredName": null,
+      "companyStatus": null,
+      "accountsType": null,
+      "accountsOverdue": null,
+      "confirmationStatementOverdue": null,
+      "hasInsolvencyHistory": null,
+      "incorporatedOn": null,
+      "matchedBy": "none",
+      "source": "stub",
+      "signals": [
+        "Doesn't look like a registered company (partnership, sole trader or unincorporated body?)."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "debtorName": "Fernlea Retail Parks Limited",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2291",
+      "invoiceDate": "2026-08-14",
+      "dueDate": "2026-09-13",
+      "amountOutstanding": 8640,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0001",
+      "ageDays": 76,
+      "ageBand": "61-90",
+      "debtorStatus": "active",
+      "recoveryRate": 0.5786,
+      "expectedRecovery": 4998.67,
+      "factors": [
+        {
+          "rule": "Age band 61-90",
+          "multiplier": 0.58
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: full",
+          "multiplier": 1.05
+        },
+        {
+          "rule": "Debtor balance £12,852",
+          "multiplier": 0.95
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Fernlea Retail Parks Limited",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2310",
+      "invoiceDate": "2026-09-02",
+      "dueDate": "2026-10-02",
+      "amountOutstanding": 4212,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0002",
+      "ageDays": 57,
+      "ageBand": "31-60",
+      "debtorStatus": "active",
+      "recoveryRate": 0.6783,
+      "expectedRecovery": 2857,
+      "factors": [
+        {
+          "rule": "Age band 31-60",
+          "multiplier": 0.68
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: full",
+          "multiplier": 1.05
+        },
+        {
+          "rule": "Debtor balance £12,852",
+          "multiplier": 0.95
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Quillon Dental Group Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2244",
+      "invoiceDate": "2026-06-19",
+      "dueDate": "2026-07-19",
+      "amountOutstanding": 5130,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0003",
+      "ageDays": 132,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.45,
+      "expectedRecovery": 2308.5,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Marrow & Finch Estate Agents Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2198",
+      "invoiceDate": "2026-04-03",
+      "dueDate": "2026-05-03",
+      "amountOutstanding": 1188,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0004",
+      "ageDays": 209,
+      "ageBand": "181-365",
+      "debtorStatus": "active",
+      "recoveryRate": 0.27,
+      "expectedRecovery": 320.76,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Marrow & Finch Estate Agents Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2255",
+      "invoiceDate": "2026-07-01",
+      "dueDate": "2026-07-31",
+      "amountOutstanding": 396,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0005",
+      "ageDays": 120,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.405,
+      "expectedRecovery": 160.38,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Holloway Street Gym Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2103",
+      "invoiceDate": "2025-11-20",
+      "dueDate": "2025-12-20",
+      "amountOutstanding": 3420,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0006",
+      "ageDays": 343,
+      "ageBand": "181-365",
+      "debtorStatus": "active-warning",
+      "recoveryRate": 0.162,
+      "expectedRecovery": 554.04,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: active-warning",
+          "multiplier": 0.6
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Tarnside Motor Company Limited",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2150",
+      "invoiceDate": "2026-01-28",
+      "dueDate": "2026-02-27",
+      "amountOutstanding": 6018,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0007",
+      "ageDays": 274,
+      "ageBand": "181-365",
+      "debtorStatus": "in-insolvency",
+      "recoveryRate": 0.009000000000000001,
+      "expectedRecovery": 54.16,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: in-insolvency",
+          "multiplier": 0.03
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Brackwater Leisure Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "INV-1987",
+      "invoiceDate": "2025-03-11",
+      "dueDate": "2025-04-10",
+      "amountOutstanding": 2604,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0008",
+      "ageDays": 597,
+      "ageBand": "1-2y",
+      "debtorStatus": "dissolved",
+      "recoveryRate": 0,
+      "expectedRecovery": 0,
+      "factors": [
+        {
+          "rule": "Age band 1-2y",
+          "multiplier": 0.16
+        },
+        {
+          "rule": "Debtor status: dissolved",
+          "multiplier": 0
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Kestrel Lane Pharmacy Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2318",
+      "invoiceDate": "2026-09-25",
+      "dueDate": "2026-10-25",
+      "amountOutstanding": 1476,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0009",
+      "ageDays": 34,
+      "ageBand": "31-60",
+      "debtorStatus": "active",
+      "recoveryRate": 0.612,
+      "expectedRecovery": 903.31,
+      "factors": [
+        {
+          "rule": "Age band 31-60",
+          "multiplier": 0.68
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Young company (<2 years)",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Oakmere Property Management Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2276",
+      "invoiceDate": "2026-07-22",
+      "dueDate": "2026-08-21",
+      "amountOutstanding": 2280,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0010",
+      "ageDays": 99,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.405,
+      "expectedRecovery": 923.4,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Oakmere Property Management Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "CN-0144",
+      "invoiceDate": "2026-08-05",
+      "dueDate": "2026-09-04",
+      "amountOutstanding": -300,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0011",
+      "ageDays": 85,
+      "ageBand": "61-90",
+      "debtorStatus": "active",
+      "recoveryRate": 0.522,
+      "expectedRecovery": -156.6,
+      "factors": [
+        {
+          "rule": "Age band 61-90",
+          "multiplier": 0.58
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": [
+        "Credit note or unallocated payment: nets off the debtor's balance."
+      ]
+    },
+    {
+      "debtorName": "The Crown & Anchor (Mr P Treloar)",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2264",
+      "invoiceDate": "2026-07-09",
+      "dueDate": "2026-08-08",
+      "amountOutstanding": 864,
+      "disputed": false,
+      "debtorType": "individual",
+      "notes": null,
+      "lineId": "L0012",
+      "ageDays": 112,
+      "ageBand": "91-180",
+      "debtorStatus": "not-a-company",
+      "recoveryRate": 0.21600000000000003,
+      "expectedRecovery": 186.62,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: not-a-company",
+          "multiplier": 0.6
+        },
+        {
+          "rule": "Debtor balance £864",
+          "multiplier": 0.8
+        }
+      ],
+      "flags": [
+        "Individual debtor: personal data; check whether consumer credit / FCA debt-collecting rules apply."
+      ]
+    },
+    {
+      "debtorName": "Vantage Print Partners",
+      "companyNumber": null,
+      "invoiceNumber": "INV-2299",
+      "invoiceDate": "2026-08-20",
+      "dueDate": "2026-09-19",
+      "amountOutstanding": 1740,
+      "disputed": false,
+      "debtorType": "unknown",
+      "notes": null,
+      "lineId": "L0013",
+      "ageDays": 70,
+      "ageBand": "61-90",
+      "debtorStatus": "not-a-company",
+      "recoveryRate": 0.348,
+      "expectedRecovery": 605.52,
+      "factors": [
+        {
+          "rule": "Age band 61-90",
+          "multiplier": 0.58
+        },
+        {
+          "rule": "Debtor status: not-a-company",
+          "multiplier": 0.6
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "totals": {
+    "lineCount": 13,
+    "debtorCount": 10,
+    "faceValue": 37668,
+    "expectedGrossRecovery": 13715.76,
+    "caseAdjustment": 0.9,
+    "expectedNetRecovery": 12344.18,
+    "collectionCosts": 2211.63,
+    "suggestedOffer": 4050,
+    "offerAsPctOfFace": 10.75
+  },
+  "decision": {
+    "kind": "offer",
+    "reasons": []
+  },
+  "caseFlags": [
+    "Charge over debts said to be released by Example Invoice Finance Ltd: get a copy of the release (or deed of release / reassignment).",
+    "IP mentions: Oakmere say the boards were the wrong colour.",
+    "1 debtor(s) are individuals: personal data, and consumer debt collection may need FCA permission. Consider excluding them."
+  ],
+  "byAgeBand": [
+    {
+      "band": "31-60",
+      "count": 2,
+      "faceValue": 5688,
+      "expectedRecovery": 3760.31
+    },
+    {
+      "band": "61-90",
+      "count": 3,
+      "faceValue": 10080,
+      "expectedRecovery": 5447.59
+    },
+    {
+      "band": "91-180",
+      "count": 4,
+      "faceValue": 8670,
+      "expectedRecovery": 3578.9
+    },
+    {
+      "band": "181-365",
+      "count": 3,
+      "faceValue": 10626,
+      "expectedRecovery": 928.96
+    },
+    {
+      "band": "1-2y",
+      "count": 1,
+      "faceValue": 2604,
+      "expectedRecovery": 0
+    }
+  ]
+}

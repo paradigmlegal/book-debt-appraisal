@@ -1,0 +1,337 @@
+{
+  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "engineVersion": "0.1.0",
+  "rulesVersion": "0.1-draft",
+  "caseAnswers": {
+    "companyName": "Brightwater Digital Ltd",
+    "companyNumber": "ZZ900004",
+    "insolvencyType": "administration",
+    "appointmentDate": "2026-10-20",
+    "ipName": "Sample Administrator",
+    "ipFirm": "Example Advisory LLP",
+    "chargeOverDebts": "yes-not-released",
+    "chargeHolder": "Example Commercial Finance plc",
+    "collectionAttempted": "agent-instructed",
+    "recordsCompleteness": "full",
+    "knownDisputesOrSetOff": null,
+    "connectedPartyDebtors": [],
+    "notes": null
+  },
+  "valuationDate": "2026-11-28",
+  "extraction": {
+    "method": "quickbooks",
+    "sourceFile": "brightwater-digital-quickbooks.pdf",
+    "reportDate": "2026-10-31",
+    "ledgerOwner": "Brightwater Digital Ltd",
+    "printedTotal": 60280,
+    "warnings": []
+  },
+  "debtorChecks": [
+    {
+      "debtorName": "Arden Vale Logistics Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000401",
+      "registeredName": "ARDEN VALE LOGISTICS LTD",
+      "companyStatus": "active",
+      "accountsType": "full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: full to 2025-12-31.",
+        "Has registered charges (secured lender ranks ahead if it fails)."
+      ]
+    },
+    {
+      "debtorName": "Mistral Software Holdings Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000402",
+      "registeredName": "MISTRAL SOFTWARE HOLDINGS LTD",
+      "companyStatus": "active",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: total-exemption-full to 2025-12-31."
+      ]
+    },
+    {
+      "debtorName": "Pebblestone Insurance Brokers Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000403",
+      "registeredName": "PEBBLESTONE INSURANCE BROKERS LTD",
+      "companyStatus": "active",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: total-exemption-full to 2025-12-31."
+      ]
+    },
+    {
+      "debtorName": "Westmarch Clinics Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000404",
+      "registeredName": "WESTMARCH CLINICS LTD",
+      "companyStatus": "active",
+      "accountsType": "micro-entity",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: micro-entity to 2025-09-30."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "debtorName": "Arden Vale Logistics Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "BW-6120",
+      "invoiceDate": "2026-09-30",
+      "dueDate": "2026-10-14",
+      "amountOutstanding": 21600,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0001",
+      "ageDays": 45,
+      "ageBand": "31-60",
+      "debtorStatus": "active",
+      "recoveryRate": 0.6783,
+      "expectedRecovery": 14651.28,
+      "factors": [
+        {
+          "rule": "Age band 31-60",
+          "multiplier": 0.68
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: full",
+          "multiplier": 1.05
+        },
+        {
+          "rule": "Debtor balance £43,200",
+          "multiplier": 0.95
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Arden Vale Logistics Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "BW-6088",
+      "invoiceDate": "2026-08-29",
+      "dueDate": "2026-09-28",
+      "amountOutstanding": 21600,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0002",
+      "ageDays": 61,
+      "ageBand": "61-90",
+      "debtorStatus": "active",
+      "recoveryRate": 0.5786,
+      "expectedRecovery": 12496.68,
+      "factors": [
+        {
+          "rule": "Age band 61-90",
+          "multiplier": 0.58
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: full",
+          "multiplier": 1.05
+        },
+        {
+          "rule": "Debtor balance £43,200",
+          "multiplier": 0.95
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Mistral Software Holdings Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "BW-C114",
+      "invoiceDate": "2026-09-10",
+      "dueDate": "2026-09-10",
+      "amountOutstanding": -1250,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Credit note",
+      "lineId": "L0003",
+      "ageDays": 79,
+      "ageBand": "61-90",
+      "debtorStatus": "active",
+      "recoveryRate": 0.58,
+      "expectedRecovery": -725,
+      "factors": [
+        {
+          "rule": "Age band 61-90",
+          "multiplier": 0.58
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        }
+      ],
+      "flags": [
+        "Credit note or unallocated payment: nets off the debtor's balance."
+      ]
+    },
+    {
+      "debtorName": "Mistral Software Holdings Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "BW-6035",
+      "invoiceDate": "2026-07-17",
+      "dueDate": "2026-08-16",
+      "amountOutstanding": 9870,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0004",
+      "ageDays": 104,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.45,
+      "expectedRecovery": 4441.5,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Pebblestone Insurance Brokers Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "BW-5990",
+      "invoiceDate": "2026-06-05",
+      "dueDate": "2026-07-05",
+      "amountOutstanding": 4500,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0005",
+      "ageDays": 146,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.45,
+      "expectedRecovery": 2025,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Westmarch Clinics Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "BW-5871",
+      "invoiceDate": "2026-03-12",
+      "dueDate": "2026-04-11",
+      "amountOutstanding": 3960,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": null,
+      "lineId": "L0006",
+      "ageDays": 231,
+      "ageBand": "181-365",
+      "debtorStatus": "active",
+      "recoveryRate": 0.27,
+      "expectedRecovery": 1069.2,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "totals": {
+    "lineCount": 6,
+    "debtorCount": 4,
+    "faceValue": 60280,
+    "expectedGrossRecovery": 33958.66,
+    "caseAdjustment": 0.75,
+    "expectedNetRecovery": 25469,
+    "collectionCosts": 3980.35,
+    "suggestedOffer": 0,
+    "offerAsPctOfFace": 0
+  },
+  "decision": {
+    "kind": "no-offer",
+    "reasons": [
+      "Example Commercial Finance plc holds a charge over the book debts that hasn't been released. The debts (or their proceeds) belong to the charge holder, so there may be nothing for the IP to sell. Ask whether the charge holder will release or sell to us directly.",
+      "If that were resolved, the offer on these numbers would be about £8,550."
+    ]
+  },
+  "caseFlags": [],
+  "byAgeBand": [
+    {
+      "band": "31-60",
+      "count": 1,
+      "faceValue": 21600,
+      "expectedRecovery": 14651.28
+    },
+    {
+      "band": "61-90",
+      "count": 2,
+      "faceValue": 20350,
+      "expectedRecovery": 11771.68
+    },
+    {
+      "band": "91-180",
+      "count": 2,
+      "faceValue": 14370,
+      "expectedRecovery": 6466.5
+    },
+    {
+      "band": "181-365",
+      "count": 1,
+      "faceValue": 3960,
+      "expectedRecovery": 1069.2
+    }
+  ]
+}

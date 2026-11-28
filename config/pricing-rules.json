@@ -1,0 +1,96 @@
+{
+  "version": "0.1-draft",
+  "_status": "ALL VALUES BELOW ARE CLAUDE'S STARTING ASSUMPTIONS, NOT MARKET DATA. Chris to tune them from experience and from real outcomes.",
+
+  "baseRecoveryByAgeBand": {
+    "_note": "Share of face value expected from an active, undisputed business debtor, by age measured from due date to the valuation date. Lower than a normal trading ledger because debtors of an insolvent company often stop paying or raise complaints once the supplier has failed.",
+    "current": 0.80,
+    "1-30": 0.75,
+    "31-60": 0.68,
+    "61-90": 0.58,
+    "91-180": 0.45,
+    "181-365": 0.30,
+    "1-2y": 0.16,
+    "2-6y": 0.07,
+    "6y+": 0.0,
+    "unknown": 0.35
+  },
+
+  "debtorStatusMultiplier": {
+    "_note": "Applied on top of the age band, from the Companies House check.",
+    "active": 1.0,
+    "active-warning": 0.6,
+    "in-insolvency": 0.03,
+    "dissolved": 0.0,
+    "not-found": 0.5,
+    "not-a-company": 0.6,
+    "unchecked": 0.75
+  },
+
+  "accountsTypeMultiplier": {
+    "_note": "Rough proxy for the debtor's size and ability to pay, from the type of the last accounts filed.",
+    "full": 1.05,
+    "medium": 1.05,
+    "group": 1.05,
+    "small": 1.0,
+    "total-exemption-full": 1.0,
+    "total-exemption-small": 1.0,
+    "unaudited-abridged": 0.97,
+    "micro-entity": 0.9,
+    "dormant": 0.5,
+    "default": 1.0
+  },
+
+  "debtorBalanceBands": {
+    "_note": "By the debtor's total net balance (all their invoices). Small balances cost nearly as much to chase as large ones; very large ones are more likely to be defended.",
+    "bands": [
+      { "upTo": 250, "multiplier": 0.5 },
+      { "upTo": 1000, "multiplier": 0.8 },
+      { "upTo": 10000, "multiplier": 1.0 },
+      { "upTo": 50000, "multiplier": 0.95 },
+      { "upTo": null, "multiplier": 0.85 }
+    ]
+  },
+
+  "lineFlags": {
+    "_note": "Multipliers for problems marked on the ledger itself.",
+    "disputed": 0.35,
+    "retention": 0.5,
+    "connectedParty": 0.5,
+    "individualDebtor": 1.0,
+    "youngCompany": 0.9,
+    "directorLoan": 0.0
+  },
+
+  "statuteBarredYears": 6,
+
+  "caseMultipliers": {
+    "_note": "Applied to the whole ledger from the IP's answers.",
+    "collectionAttempted": {
+      "none": 1.0,
+      "letters-sent": 0.9,
+      "agent-instructed": 0.75,
+      "legal-action-started": 0.85
+    },
+    "recordsCompleteness": {
+      "full": 1.0,
+      "partial": 0.85,
+      "ledger-only": 0.65
+    }
+  },
+
+  "collectionCosts": {
+    "_note": "Our expected cost of collecting: a percentage of what we collect plus a fixed amount per debtor (letters, searches, court fees not recovered).",
+    "percentOfRecovery": 0.15,
+    "perDebtor": 40
+  },
+
+  "offer": {
+    "_note": "Offer = expected net recovery x offerShare, rounded down. offerShare leaves room for risk, time value and profit.",
+    "offerShare": 0.4,
+    "roundDownTo": 50,
+    "minimumOffer": 250,
+    "referToChrisAbove": 25000,
+    "_minimumNote": "Below minimumOffer we don't make an offer. Above referToChrisAbove the report is marked for extra review (first-phase exposure cap)."
+  }
+}

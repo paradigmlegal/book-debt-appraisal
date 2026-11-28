@@ -1,0 +1,17 @@
+{
+  "companyName": "Coastline Events & Catering Ltd",
+  "companyNumber": "ZZ900003",
+  "insolvencyType": "CVL",
+  "appointmentDate": "2026-09-01",
+  "ipName": "Sample IP",
+  "ipFirm": "Example Insolvency Ltd",
+  "chargeOverDebts": "no",
+  "chargeHolder": null,
+  "collectionAttempted": "letters-sent",
+  "recordsCompleteness": "ledger-only",
+  "knownDisputesOrSetOff": null,
+  "connectedPartyDebtors": [
+    "Coastline Events (Dave's loan acct)"
+  ],
+  "notes": "Director's loan account appears on the ledger."
+}

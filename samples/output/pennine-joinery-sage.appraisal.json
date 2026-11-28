@@ -1,0 +1,627 @@
+{
+  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "engineVersion": "0.1.0",
+  "rulesVersion": "0.1-draft",
+  "caseAnswers": {
+    "companyName": "Pennine Joinery Ltd",
+    "companyNumber": "ZZ900002",
+    "insolvencyType": "compulsory liquidation",
+    "appointmentDate": "2026-09-22",
+    "ipName": "Official Receiver (sample)",
+    "ipFirm": null,
+    "chargeOverDebts": "no",
+    "chargeHolder": null,
+    "collectionAttempted": "none",
+    "recordsCompleteness": "partial",
+    "knownDisputesOrSetOff": "Moorcroft claim snagging costs; retentions depend on defects periods.",
+    "connectedPartyDebtors": [
+      "Pennine Joinery Holdings Ltd"
+    ],
+    "notes": "Holdings company is owned by the director."
+  },
+  "valuationDate": "2026-11-28",
+  "extraction": {
+    "method": "sage",
+    "sourceFile": "pennine-joinery-sage.csv",
+    "reportDate": "2026-09-30",
+    "ledgerOwner": "Pennine Joinery Ltd",
+    "printedTotal": 61599,
+    "warnings": [
+      "No due date column; assumed 30-day terms from invoice date."
+    ]
+  },
+  "debtorChecks": [
+    {
+      "debtorName": "Calder Valley Homes Limited",
+      "status": "active",
+      "companyNumber": "ZZ000201",
+      "registeredName": "CALDER VALLEY HOMES LIMITED",
+      "companyStatus": "active",
+      "accountsType": "full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: full to 2025-12-31.",
+        "Has registered charges (secured lender ranks ahead if it fails)."
+      ]
+    },
+    {
+      "debtorName": "Stannard Build Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000202",
+      "registeredName": "STANNARD BUILD LTD",
+      "companyStatus": "active",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: total-exemption-full to 2025-12-31."
+      ]
+    },
+    {
+      "debtorName": "Ribblesdale Construction Ltd",
+      "status": "in-insolvency",
+      "companyNumber": "ZZ000203",
+      "registeredName": "RIBBLESDALE CONSTRUCTION LTD",
+      "companyStatus": "administration",
+      "accountsType": "total-exemption-full",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": true,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "In administration; likely only a dividend, if anything."
+      ]
+    },
+    {
+      "debtorName": "Moorcroft Developments Ltd",
+      "status": "active-warning",
+      "companyNumber": "ZZ000204",
+      "registeredName": "MOORCROFT DEVELOPMENTS LTD",
+      "companyStatus": "active",
+      "accountsType": "small",
+      "accountsOverdue": true,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Accounts overdue.",
+        "Last accounts: small to 2024-06-30."
+      ]
+    },
+    {
+      "debtorName": "Pennine Joinery Holdings Ltd",
+      "status": "active-warning",
+      "companyNumber": "ZZ000205",
+      "registeredName": "PENNINE JOINERY HOLDINGS LTD",
+      "companyStatus": "active",
+      "accountsType": "dormant",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: dormant to 2025-12-31.",
+        "Files dormant accounts, yet owes a trade debt: check the right entity."
+      ]
+    },
+    {
+      "debtorName": "Hebden Interiors Ltd",
+      "status": "active",
+      "companyNumber": "ZZ000206",
+      "registeredName": "HEBDEN INTERIORS LTD",
+      "companyStatus": "active",
+      "accountsType": "micro-entity",
+      "accountsOverdue": false,
+      "confirmationStatementOverdue": false,
+      "hasInsolvencyHistory": false,
+      "incorporatedOn": "2012-04-02",
+      "matchedBy": "exact-name",
+      "source": "stub",
+      "signals": [
+        "Last accounts: micro-entity to 2025-09-30."
+      ]
+    },
+    {
+      "debtorName": "Mr A Greenhalgh",
+      "status": "not-a-company",
+      "companyNumber": null,
+      "registeredName": null,
+      "companyStatus": null,
+      "accountsType": null,
+      "accountsOverdue": null,
+      "confirmationStatementOverdue": null,
+      "hasInsolvencyHistory": null,
+      "incorporatedOn": null,
+      "matchedBy": "none",
+      "source": "none",
+      "signals": [
+        "Individual or sole trader: not on Companies House. No credit check run (data protection: only add one if needed)."
+      ]
+    },
+    {
+      "debtorName": "Lister Mill Lofts Ltd",
+      "status": "not-found",
+      "companyNumber": null,
+      "registeredName": null,
+      "companyStatus": null,
+      "accountsType": null,
+      "accountsOverdue": null,
+      "confirmationStatementOverdue": null,
+      "hasInsolvencyHistory": null,
+      "incorporatedOn": null,
+      "matchedBy": "none",
+      "source": "stub",
+      "signals": [
+        "No matching company found on Companies House."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "debtorName": "Calder Valley Homes Limited",
+      "companyNumber": null,
+      "invoiceNumber": "14022",
+      "invoiceDate": "2026-07-15",
+      "dueDate": "2026-08-14",
+      "amountOutstanding": 11880,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Plot 12-18 staircases",
+      "lineId": "L0001",
+      "ageDays": 106,
+      "ageBand": "91-180",
+      "debtorStatus": "active",
+      "recoveryRate": 0.4489,
+      "expectedRecovery": 5332.64,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: full",
+          "multiplier": 1.05
+        },
+        {
+          "rule": "Debtor balance £14,330",
+          "multiplier": 0.95
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Calder Valley Homes Limited",
+      "companyNumber": null,
+      "invoiceNumber": "13871",
+      "invoiceDate": "2026-02-27",
+      "dueDate": "2026-03-29",
+      "amountOutstanding": 2450,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Retention 5% Phase 1",
+      "lineId": "L0002",
+      "ageDays": 244,
+      "ageBand": "181-365",
+      "debtorStatus": "active",
+      "recoveryRate": 0.1496,
+      "expectedRecovery": 366.58,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: full",
+          "multiplier": 1.05
+        },
+        {
+          "rule": "Debtor balance £14,330",
+          "multiplier": 0.95
+        },
+        {
+          "rule": "Retention",
+          "multiplier": 0.5
+        }
+      ],
+      "flags": [
+        "Retention: usually only payable after practical completion or defects period; check the contract."
+      ]
+    },
+    {
+      "debtorName": "Stannard Build Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "14040",
+      "invoiceDate": "2026-08-08",
+      "dueDate": "2026-09-07",
+      "amountOutstanding": 6324,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Doorsets Hall Lane",
+      "lineId": "L0003",
+      "ageDays": 82,
+      "ageBand": "61-90",
+      "debtorStatus": "active",
+      "recoveryRate": 0.58,
+      "expectedRecovery": 3667.92,
+      "factors": [
+        {
+          "rule": "Age band 61-90",
+          "multiplier": 0.58
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Stannard Build Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "CR221",
+      "invoiceDate": "2026-08-30",
+      "dueDate": "2026-09-29",
+      "amountOutstanding": -612,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Credit - damaged doors; Credit note",
+      "lineId": "L0004",
+      "ageDays": 60,
+      "ageBand": "31-60",
+      "debtorStatus": "active",
+      "recoveryRate": 0.68,
+      "expectedRecovery": -416.16,
+      "factors": [
+        {
+          "rule": "Age band 31-60",
+          "multiplier": 0.68
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        }
+      ],
+      "flags": [
+        "Credit note or unallocated payment: nets off the debtor's balance."
+      ]
+    },
+    {
+      "debtorName": "Ribblesdale Construction Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "13950",
+      "invoiceDate": "2026-05-12",
+      "dueDate": "2026-06-11",
+      "amountOutstanding": 9150,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Kitchens block B",
+      "lineId": "L0005",
+      "ageDays": 170,
+      "ageBand": "91-180",
+      "debtorStatus": "in-insolvency",
+      "recoveryRate": 0.013500000000000002,
+      "expectedRecovery": 123.53,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: in-insolvency",
+          "multiplier": 0.03
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Moorcroft Developments Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "13702",
+      "invoiceDate": "2025-12-04",
+      "dueDate": "2026-01-03",
+      "amountOutstanding": 4870,
+      "disputed": true,
+      "debtorType": "business",
+      "notes": "Windows - disputed snagging",
+      "lineId": "L0006",
+      "ageDays": 329,
+      "ageBand": "181-365",
+      "debtorStatus": "active-warning",
+      "recoveryRate": 0.063,
+      "expectedRecovery": 306.81,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: active-warning",
+          "multiplier": 0.6
+        },
+        {
+          "rule": "Marked as disputed",
+          "multiplier": 0.35
+        }
+      ],
+      "flags": [
+        "Disputed on the ledger: need the paperwork to assess."
+      ]
+    },
+    {
+      "debtorName": "Moorcroft Developments Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "13899",
+      "invoiceDate": "2026-03-19",
+      "dueDate": "2026-04-18",
+      "amountOutstanding": 1320,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Retention 3% Ashby Rd",
+      "lineId": "L0007",
+      "ageDays": 224,
+      "ageBand": "181-365",
+      "debtorStatus": "active-warning",
+      "recoveryRate": 0.09,
+      "expectedRecovery": 118.8,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: active-warning",
+          "multiplier": 0.6
+        },
+        {
+          "rule": "Retention",
+          "multiplier": 0.5
+        }
+      ],
+      "flags": [
+        "Retention: usually only payable after practical completion or defects period; check the contract."
+      ]
+    },
+    {
+      "debtorName": "Pennine Joinery Holdings Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "13999",
+      "invoiceDate": "2026-06-30",
+      "dueDate": "2026-07-30",
+      "amountOutstanding": 18000,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Management charge",
+      "lineId": "L0008",
+      "ageDays": 121,
+      "ageBand": "91-180",
+      "debtorStatus": "active-warning",
+      "recoveryRate": 0.0641,
+      "expectedRecovery": 1154.25,
+      "factors": [
+        {
+          "rule": "Age band 91-180",
+          "multiplier": 0.45
+        },
+        {
+          "rule": "Debtor status: active-warning",
+          "multiplier": 0.6
+        },
+        {
+          "rule": "Accounts type: dormant",
+          "multiplier": 0.5
+        },
+        {
+          "rule": "Debtor balance £18,000",
+          "multiplier": 0.95
+        },
+        {
+          "rule": "Connected party",
+          "multiplier": 0.5
+        }
+      ],
+      "flags": [
+        "Connected party: may be better pursued as part of a wider claim (e.g. director's loan or transaction at undervalue)."
+      ]
+    },
+    {
+      "debtorName": "Hebden Interiors Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "14061",
+      "invoiceDate": "2026-09-04",
+      "dueDate": "2026-10-04",
+      "amountOutstanding": 3216,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Shopfit joinery",
+      "lineId": "L0009",
+      "ageDays": 55,
+      "ageBand": "31-60",
+      "debtorStatus": "active",
+      "recoveryRate": 0.612,
+      "expectedRecovery": 1968.19,
+      "factors": [
+        {
+          "rule": "Age band 31-60",
+          "multiplier": 0.68
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Hebden Interiors Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "14066",
+      "invoiceDate": "2026-09-18",
+      "dueDate": "2026-10-18",
+      "amountOutstanding": 486,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Extras",
+      "lineId": "L0010",
+      "ageDays": 41,
+      "ageBand": "31-60",
+      "debtorStatus": "active",
+      "recoveryRate": 0.612,
+      "expectedRecovery": 297.43,
+      "factors": [
+        {
+          "rule": "Age band 31-60",
+          "multiplier": 0.68
+        },
+        {
+          "rule": "Debtor status: active",
+          "multiplier": 1
+        },
+        {
+          "rule": "Accounts type: micro-entity",
+          "multiplier": 0.9
+        }
+      ],
+      "flags": []
+    },
+    {
+      "debtorName": "Mr A Greenhalgh",
+      "companyNumber": null,
+      "invoiceNumber": "13920",
+      "invoiceDate": "2026-04-22",
+      "dueDate": "2026-05-22",
+      "amountOutstanding": 2940,
+      "disputed": false,
+      "debtorType": "individual",
+      "notes": "Bespoke wardrobes",
+      "lineId": "L0011",
+      "ageDays": 190,
+      "ageBand": "181-365",
+      "debtorStatus": "not-a-company",
+      "recoveryRate": 0.18,
+      "expectedRecovery": 529.2,
+      "factors": [
+        {
+          "rule": "Age band 181-365",
+          "multiplier": 0.3
+        },
+        {
+          "rule": "Debtor status: not-a-company",
+          "multiplier": 0.6
+        }
+      ],
+      "flags": [
+        "Individual debtor: personal data; check whether consumer credit / FCA debt-collecting rules apply."
+      ]
+    },
+    {
+      "debtorName": "Lister Mill Lofts Ltd",
+      "companyNumber": null,
+      "invoiceNumber": "11204",
+      "invoiceDate": "2019-10-03",
+      "dueDate": "2019-11-02",
+      "amountOutstanding": 1575,
+      "disputed": false,
+      "debtorType": "business",
+      "notes": "Balance of account",
+      "lineId": "L0012",
+      "ageDays": 2583,
+      "ageBand": "6y+",
+      "debtorStatus": "not-found",
+      "recoveryRate": 0,
+      "expectedRecovery": 0,
+      "factors": [
+        {
+          "rule": "Age band 6y+",
+          "multiplier": 0
+        },
+        {
+          "rule": "Debtor status: not-found",
+          "multiplier": 0.5
+        }
+      ],
+      "flags": [
+        "Over 6 years past due: probably statute barred unless acknowledged or part paid in writing."
+      ]
+    }
+  ],
+  "totals": {
+    "lineCount": 12,
+    "debtorCount": 8,
+    "faceValue": 61599,
+    "expectedGrossRecovery": 13449.19,
+    "caseAdjustment": 0.85,
+    "expectedNetRecovery": 11431.81,
+    "collectionCosts": 1994.77,
+    "suggestedOffer": 3750,
+    "offerAsPctOfFace": 6.09
+  },
+  "decision": {
+    "kind": "offer",
+    "reasons": []
+  },
+  "caseFlags": [
+    "IP mentions: Moorcroft claim snagging costs; retentions depend on defects periods.",
+    "Connected-party debtors: Pennine Joinery Holdings Ltd.",
+    "1 debtor(s) are individuals: personal data, and consumer debt collection may need FCA permission. Consider excluding them.",
+    "1 line(s) over 6 years old valued at nil (likely statute barred)."
+  ],
+  "byAgeBand": [
+    {
+      "band": "31-60",
+      "count": 3,
+      "faceValue": 3090,
+      "expectedRecovery": 1849.46
+    },
+    {
+      "band": "61-90",
+      "count": 1,
+      "faceValue": 6324,
+      "expectedRecovery": 3667.92
+    },
+    {
+      "band": "91-180",
+      "count": 3,
+      "faceValue": 39030,
+      "expectedRecovery": 6610.42
+    },
+    {
+      "band": "181-365",
+      "count": 4,
+      "faceValue": 11580,
+      "expectedRecovery": 1321.39
+    },
+    {
+      "band": "6y+",
+      "count": 1,
+      "faceValue": 1575,
+      "expectedRecovery": 0
+    }
+  ]
+}

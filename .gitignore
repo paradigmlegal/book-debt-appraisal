@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.cache/
+out/
+# Real ledgers must never be committed. Put them in a folder outside the repo.
+ledgers/
+uploads/

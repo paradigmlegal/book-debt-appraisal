@@ -1,0 +1,440 @@
+{
+  "_note": "Synthetic Companies House profiles for testing. Not real companies.",
+  "companies": [
+    {
+      "company_number": "ZZ000101",
+      "company_name": "FERNLEA RETAIL PARKS LIMITED",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": true,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000102",
+      "company_name": "QUILLON DENTAL GROUP LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000103",
+      "company_name": "MARROW & FINCH ESTATE AGENTS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "micro-entity",
+          "made_up_to": "2025-09-30"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000104",
+      "company_name": "HOLLOWAY STREET GYM LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": true,
+        "last_accounts": {
+          "type": "micro-entity",
+          "made_up_to": "2023-03-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": true
+      },
+      "company_status_detail": "active-proposal-to-strike-off"
+    },
+    {
+      "company_number": "ZZ000105",
+      "company_name": "TARNSIDE MOTOR COMPANY LIMITED",
+      "company_status": "liquidation",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": true,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000106",
+      "company_name": "BRACKWATER LEISURE LTD",
+      "company_status": "dissolved",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      },
+      "date_of_cessation": "2026-06-17"
+    },
+    {
+      "company_number": "ZZ000107",
+      "company_name": "KESTREL LANE PHARMACY LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2025-08-11",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000108",
+      "company_name": "OAKMERE PROPERTY MANAGEMENT LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "micro-entity",
+          "made_up_to": "2025-09-30"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000201",
+      "company_name": "CALDER VALLEY HOMES LIMITED",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": true,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000202",
+      "company_name": "STANNARD BUILD LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000203",
+      "company_name": "RIBBLESDALE CONSTRUCTION LTD",
+      "company_status": "administration",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": true,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000204",
+      "company_name": "MOORCROFT DEVELOPMENTS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": true,
+        "last_accounts": {
+          "type": "small",
+          "made_up_to": "2024-06-30"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000205",
+      "company_name": "PENNINE JOINERY HOLDINGS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "dormant",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000206",
+      "company_name": "HEBDEN INTERIORS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "micro-entity",
+          "made_up_to": "2025-09-30"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000114",
+      "company_name": "SEAVIEW HOTELS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000301",
+      "company_name": "HARROWGATE WEDDING VENUES LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "micro-entity",
+          "made_up_to": "2025-09-30"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000302",
+      "company_name": "SALTMARSH BREWING CO LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2025-01-20",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000303",
+      "company_name": "PENHALLOW GOLF CLUB LIMITED",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": true,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000304",
+      "company_name": "GULLROCK FESTIVALS LTD",
+      "company_status": "liquidation",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": true,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000401",
+      "company_name": "ARDEN VALE LOGISTICS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": true,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000402",
+      "company_name": "MISTRAL SOFTWARE HOLDINGS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000403",
+      "company_name": "PEBBLESTONE INSURANCE BROKERS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "total-exemption-full",
+          "made_up_to": "2025-12-31"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    },
+    {
+      "company_number": "ZZ000404",
+      "company_name": "WESTMARCH CLINICS LTD",
+      "company_status": "active",
+      "type": "ltd",
+      "date_of_creation": "2012-04-02",
+      "has_insolvency_history": false,
+      "has_charges": false,
+      "accounts": {
+        "overdue": false,
+        "last_accounts": {
+          "type": "micro-entity",
+          "made_up_to": "2025-09-30"
+        }
+      },
+      "confirmation_statement": {
+        "overdue": false
+      }
+    }
+  ]
+}

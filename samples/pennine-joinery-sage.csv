@@ -1,0 +1,20 @@
+Pennine Joinery Ltd
+Aged Debtors Analysis (Detailed)
+Date: 30/09/2026
+Customer From: ,Customer To: ZZZZZZZZ
+
+A/C,Name,Type,Date,Ref,Details,Balance,Future,Current,Period 1,Period 2,Period 3,Older
+CVH001,Calder Valley Homes Limited,SI,15/07/2026,14022,Plot 12-18 staircases,11880.00,0.00,0.00,0.00,11880.00,0.00,0.00
+CVH001,Calder Valley Homes Limited,SI,27/02/2026,13871,Retention 5% Phase 1,2450.00,0.00,0.00,0.00,0.00,0.00,2450.00
+STB002,Stannard Build Ltd,SI,08/08/2026,14040,Doorsets Hall Lane,6324.00,0.00,0.00,6324.00,0.00,0.00,0.00
+STB002,Stannard Build Ltd,SC,30/08/2026,CR221,Credit - damaged doors,-612.00,0.00,0.00,-612.00,0.00,0.00,0.00
+RBC003,Ribblesdale Construction Ltd,SI,12/05/2026,13950,Kitchens block B,9150.00,0.00,0.00,0.00,0.00,0.00,9150.00
+MCD004,Moorcroft Developments Ltd,SI,04/12/2025,13702,Windows - disputed snagging,4870.00,0.00,0.00,0.00,0.00,0.00,4870.00
+MCD004,Moorcroft Developments Ltd,SI,19/03/2026,13899,Retention 3% Ashby Rd,1320.00,0.00,0.00,0.00,0.00,0.00,1320.00
+PJH005,Pennine Joinery Holdings Ltd,SI,30/06/2026,13999,Management charge,18000.00,0.00,0.00,0.00,0.00,18000.00,0.00
+HEB006,Hebden Interiors Ltd,SI,04/09/2026,14061,Shopfit joinery,3216.00,0.00,3216.00,0.00,0.00,0.00,0.00
+HEB006,Hebden Interiors Ltd,SI,18/09/2026,14066,Extras,486.00,0.00,486.00,0.00,0.00,0.00,0.00
+GRE007,Mr A Greenhalgh,SI,22/04/2026,13920,Bespoke wardrobes,2940.00,0.00,0.00,0.00,0.00,0.00,2940.00
+OLD008,Lister Mill Lofts Ltd,SI,03/10/2019,11204,Balance of account,1575.00,0.00,0.00,0.00,0.00,0.00,1575.00
+
+Totals:,,,,,,61599.00

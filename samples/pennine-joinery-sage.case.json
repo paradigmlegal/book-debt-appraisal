@@ -1,0 +1,17 @@
+{
+  "companyName": "Pennine Joinery Ltd",
+  "companyNumber": "ZZ900002",
+  "insolvencyType": "compulsory liquidation",
+  "appointmentDate": "2026-09-22",
+  "ipName": "Official Receiver (sample)",
+  "ipFirm": null,
+  "chargeOverDebts": "no",
+  "chargeHolder": null,
+  "collectionAttempted": "none",
+  "recordsCompleteness": "partial",
+  "knownDisputesOrSetOff": "Moorcroft claim snagging costs; retentions depend on defects periods.",
+  "connectedPartyDebtors": [
+    "Pennine Joinery Holdings Ltd"
+  ],
+  "notes": "Holdings company is owned by the director."
+}
