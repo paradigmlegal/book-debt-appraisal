@@ -9,6 +9,14 @@ public upload form and review dashboard come later (see
 **Everything in `samples/` and `fixtures/` is invented.** Company numbers there
 start with `ZZ`, which Companies House never issues.
 
+## Demo website
+
+A small SvelteKit page (`src/routes/`) lets you run the sample ledgers or upload
+one and see the report. Locally: `npm run dev`. On Vercel: import this repo at
+vercel.com/new (it detects SvelteKit; no settings needed), and every push to
+`main` redeploys. Optional environment variables in Vercel: `DEMO_PASSWORD`
+(asks visitors for a password), `COMPANIES_HOUSE_API_KEY`, `ANTHROPIC_API_KEY`.
+
 ## Try it
 
 ```bash
